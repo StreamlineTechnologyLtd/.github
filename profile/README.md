@@ -1,4 +1,4 @@
-<img src="banner.png" alt="Streamline Technology: quality and innovation" width="100%">
+<img src="banner.jpg" alt="Streamline Technology: quality and innovation" width="100%">
 
 ## Streamline Technology Ltd
 
